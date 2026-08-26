@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendataan Siswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Pendataan Siswa Kelas XI</h2>
+        
+        <form id="student-form">
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Masukkan nama..." id="nama-siswa">
+            </div>
+
+            <div class="form-group">
+                <label>Jurusan</label>
+                <select id="jurusan">
+                    <option value="">-- Pilih Jurusan --</option>
+                    <option value="XI SIJA">XI Sistem Informasi Jaringan dan Aplikasi</option>
+                    <option value="XI TJAT">XI Teknik Jaringan Akses Telekomunikasi</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">Simpan Data</button>
+        </form>
+
+        <hr>
+        <h3>Daftar Siswa Terdaftar:</h3>
+        <div id="student-list">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
